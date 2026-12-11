@@ -709,7 +709,7 @@ export function registerCommands(program: Command): void {
         .requiredOption("--mint <pubkey>", "Mint address")
         .option("--json", "Output as JSON")
         .action(async (opts) => {
-            const { client, logger } = createClient(program.opts());
+            const { client } = createClient(program.opts());
             const mint = new PublicKey(opts.mint);
 
             const config = await client.getConfig(mint);
@@ -772,7 +772,7 @@ export function registerCommands(program: Command): void {
                 process.exit(1);
             }
 
-            const { client, keypair, logger, connection } = createClient(program.opts());
+            const { client, keypair, connection } = createClient(program.opts());
             const mint = new PublicKey(opts.mint);
             const holder = new PublicKey(address);
 
@@ -801,7 +801,7 @@ export function registerCommands(program: Command): void {
                 process.exit(1);
             }
 
-            const { client, keypair, logger, connection } = createClient(program.opts());
+            const { client, keypair, connection } = createClient(program.opts());
             const mint = new PublicKey(opts.mint);
             const holder = new PublicKey(address);
 

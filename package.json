@@ -33,7 +33,7 @@
     "test:screener": "GENESIS_FIXTURES=0 GATE_TESTS=tests/e2e/screener.ts scripts/test-gate.sh",
     "test:venue": "GENESIS_FIXTURES=0 GATE_TESTS=tests/e2e/venue.ts scripts/test-gate.sh",
     "test:sdk": "yarn workspace @thawgate/sdk build && yarn workspace @thawgate/cli build && GENESIS_FIXTURES=0 GATE_TESTS=tests/e2e/sdk.ts scripts/test-gate.sh",
-    "lint": "yarn workspaces run lint",
+    "lint": "yarn workspace @thawgate/sdk lint && yarn workspace @thawgate/cli lint",
     "typecheck": "yarn workspace @thawgate/sdk build && yarn workspace @thawgate/shared build && yarn workspaces run typecheck"
   },
   "devDependencies": {

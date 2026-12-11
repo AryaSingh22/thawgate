@@ -34,7 +34,7 @@
         "typecheck": "tsc --noEmit",
         "test": "vitest run",
         "test:watch": "vitest",
-        "lint": "eslint src --ext .ts"
+        "lint": "eslint src"
     },
     "dependencies": {
         "@thawgate/sdk": "0.1.0",
