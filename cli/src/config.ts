@@ -8,7 +8,6 @@
 import * as fs from "fs";
 import * as path from "path";
 import * as os from "os";
-import { PublicKey } from "@solana/web3.js";
 import * as dotenv from "dotenv";
 
 dotenv.config();

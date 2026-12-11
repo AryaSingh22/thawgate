@@ -28,7 +28,7 @@ import {
     findReserveAttestationPda,
 } from "../pda";
 import { ComplianceMode, RoleType } from "../types";
-import type { InitializeArgs, TransactionResult } from "../types";
+import type { InitializeArgs } from "../types";
 import { parseError } from "../errors";
 
 /**

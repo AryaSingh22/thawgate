@@ -96,6 +96,16 @@ jobs:
       - name: TypeScript check (CLI)
         run: yarn workspace @thawgate/cli run typecheck
 
+      # The services and their tests were never type-checked in CI. The shared package needs its Prisma client first.
+      - name: Generate Prisma client
+        run: yarn workspace @thawgate/shared run db:generate
+
+      - name: TypeScript check (all workspaces, tests included)
+        run: yarn typecheck
+
+      - name: Lint (SDK, CLI)
+        run: yarn lint
+
       - name: Run tests
         run: yarn test
 

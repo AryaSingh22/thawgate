@@ -14,7 +14,6 @@ import {
     TransactionInstruction,
 } from "@solana/web3.js";
 import { Program } from "@coral-xyz/anchor";
-import BN from "bn.js";
 import {
     TOKEN_2022_PROGRAM_ID,
     getAssociatedTokenAddressSync,
@@ -27,8 +26,8 @@ import {
     findAllowlistPda,
 } from "../pda";
 import { RoleType } from "../types";
-import type { StablecoinConfig, BlacklistEntry } from "../types";
-import { FeatureNotEnabledError, parseError } from "../errors";
+import type { BlacklistEntry } from "../types";
+import { parseError } from "../errors";
 
 /**
  * ComplianceModule — SSS-2 compliance operations.
